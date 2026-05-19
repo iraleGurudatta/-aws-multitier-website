@@ -93,6 +93,7 @@ Cost-effective and production-ready design.
 Gurudatta Vijay Irale
 
 BE Computer Engineering | Cloud & DevOps Enthusiast
+PREC LONI
 
 🚀 Skilled in AWS, EC2, RDS, EFS, VPC, Auto Scaling, Load Balancers
 
